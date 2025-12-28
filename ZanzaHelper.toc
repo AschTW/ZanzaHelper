@@ -1,0 +1,5 @@
+## Interface: 11200
+## Title: ZanzaHelper
+## Notes: Click-assisted Zanza token turn-ins
+## Author: Ascherit
+ZanzaHelper.lua
